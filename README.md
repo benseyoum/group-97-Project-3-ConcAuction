@@ -64,4 +64,4 @@ Can be found in ``writeups`` folders
 **GenAI Note**: 
 - Alex: has not used any GenAI since D4.
 - Krish: has not used any GenAI since D4.
-- Ben: 
+- Ben: has not used any GenAI since D4.
