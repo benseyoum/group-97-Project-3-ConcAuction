@@ -1,0 +1,33 @@
+What changed from the spec, and why?
+In the spec, we underestimated how many fields certain classes needed to pull in order to communicate with each other properly. 
+Therefore, the largest change in raw code content was the implementation of several getters. Another change was the implementation 
+of some setters for the controllers in ConsoleView. This wasn’t necessarily crucial for functionality but it greatly improved code 
+readability when trying to initialize the view and controllers for both tests and the main class. Additionally, the spec lacked 
+strong definitions for the winner system so the spec changed to add some new methods and fields to support its implementation. 
+Of course, the D4 feature and stretch goal of randomized items also changed the spec. 
+
+What does “separation of concerns” mean to you after this project?
+After working with the MVC model, what separation of concerns means to me is the division between two layers or ‘groups’ of code or 
+program functionality. In the example of MVC, the model handles the raw data and view handles the visual presentation. These layers 
+have distinct functionalities and cover different ‘concerns.’ To separate them means that they do not interfere with each other directly. 
+This is helpful in developing them separately. 
+
+Where did keeping the model and view apart pay off?
+Their separation made collaboration much easier. As each the model, view, and controller layers should be somewhat independent of each other, 
+it was reasonable to split them amongst our 3 members. In this sense, the model and view were pretty easy to understand and develop as they 
+were so compartmentalized. Implementation of the controller was tougher as ensuring the two layers communicated but didn’t overlap was difficult. 
+
+What did adding your D4 feature reveal about your design — and what would you draw differently if you started over?
+Implementing the D4 features revealed that our MVC separation was rather effective. It was simple to implement the feature on the model and view ends. 
+However, once again, the controller was more difficult to connect. If we could change things, I believe changing our implementation of the controllers 
+would have streamlined the process. This could’ve involved further division of functionality within each of the controller classes (implementing more 
+functions) as some of the controller class functions grew rather large. 
+
+Where did MVC feel like overhead, and how did you handle it?
+Developing the controller and main method made the MVC feel like overhead. This is because it was very tempting to directly connect the model and view 
+during this phase. The solution would’ve been temporarily very easy to implement, but we understood it would ultimately cause problems in the 
+implementation of future functions. 
+
+How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)
+I did not use any GenAI throughout the entire project. I’m personally quite against overreliance on GenAI for educational purposes. I believe it somewhat 
+defeats the purpose of hands-on learning. I found that ‘manual’ coding allowed me to better understand the systems. 
