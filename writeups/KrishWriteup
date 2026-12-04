@@ -1,0 +1,9 @@
+Something that changed from our spec was that our original idea was for this to be a game. Players would put up their own items for auction. The goal was to have the  highest value inventory at the end. After feedback, we realized that this idea was way too complex and we just simplified it to an auction simulator. 
+The game generates a queue of items that players bid on. This made it far less complex and allowed us to achieve something realistic.
+
+Week 10, MVC to me meant splitting the parts up and each part of the MVC would take care of its own part. Now I understand that all of these parts communicate with each other. For example, the view needs to be updated with new info.
+
+Where MVC helped was that it made division of work very easy and there was not a huge amount of overlap and we were able to get it done. It was a lot cleaner and testable and splitting up like this made a lot of sense.
+
+Where MVC got in the way was that every time a small change was made, no matter how big or small, we would to check every single part of it to ensure it was implemented properly and each part handled the change, we were also deciding early about where checks should be handled
+Outside of stuff like that, it was not too bad. I would say I think this would be more helpful for a project of larger scale. For smaller projects it can be unncessarily complex.
