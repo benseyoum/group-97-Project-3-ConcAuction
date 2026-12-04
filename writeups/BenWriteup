@@ -1,5 +1,14 @@
-Our original idea for ConcAuction was more of a competitive game, but we simplified it into an auction simulator after realizing our initial plan was too complex.
+Our original idea for ConcAuction was more of a competitive game, 
+but we simplified it into an auction simulator after realizing our initial 
+plan was too complex.
 
-My main contributions were implementing the ConsoleView, writing its tests, and helping integrate everything through ConcAuctionMain. At first, I thought MVC was mainly about separating responsibilities, but I learned that communication between the different components is just as important.
+My main contributions were implementing the ConsoleView, writing its tests,
+and helping integrate everything through ConcAuctionMain. At first, I thought
+MVC was mainly about separating responsibilities, but I learned that 
+communication between the different components is just as important.
 
-MVC made dividing work between teammates easier and kept our code organized. However, integration was challenging because changes to one class sometimes required updates to others, especially with the controllers and View. Overall, the project helped me better understand MVC, teamwork, and the importance of testing components together rather than just individually. 
+MVC made dividing work between teammates easier and kept our code organized.
+However, integration was challenging because changes to one class sometimes
+required updates to others, especially with the controllers and View. 
+Overall, the project helped me better understand MVC, teamwork, and the
+importance of testing components together rather than just individually. 
