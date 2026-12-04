@@ -97,6 +97,10 @@ public class ActionController
         }
         catch (NumberFormatException e) // Non-int check
         {
+            if (bid.equals("quit")) {
+                view.auctionMenu();
+                return true;
+            }
             errorAndAuctionMenu();
             return false;
         }

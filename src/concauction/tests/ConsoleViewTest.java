@@ -68,7 +68,7 @@ public class ConsoleViewTest
         User bidder = new User();
         Item item = new Item("Laptop", 100, 100);
         
-        view.update(350, item, bidder);
+        view.update(350, item, bidder, null);
         view.auctionMenu();
 
         String printed = outputBytes.toString();
@@ -88,7 +88,7 @@ public class ConsoleViewTest
     {
         Item item = new Item(null, 100, 100);
 
-        view.update(0, item, null);
+        view.update(0, item, null, null);
         view.auctionMenu();
 
         assertTrue(outputBytes.toString().contains("No active auction item"));
@@ -134,7 +134,7 @@ public class ConsoleViewTest
         winner.setMoney(700);
 
         view.setCurrentAuctionItem(laptop);
-        view.update(300, laptop, winner);
+        view.update(300, laptop, winner, null);
         view.bidWinScreenMenu();
 
         assertTrue(
@@ -155,7 +155,7 @@ public class ConsoleViewTest
         Item laptop = new Item("Laptop", 200, 500);
 
         view.setCurrentAuctionItem(laptop);
-        view.update(300, laptop, highestBidder);
+        view.update(300, laptop, highestBidder, null);
         view.bidWinScreenMenu();
 
         assertTrue(outputBytes.toString().contains("Unsold"));

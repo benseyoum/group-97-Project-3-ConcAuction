@@ -138,17 +138,22 @@ public class ConsoleView
 
 
     @Override
-    public void update(int bid, Item item, User leadingUser)
+    public void update(int bid, Item item, User leadingUser, List<String> standingLines)
     {
         highestBid = bid;
         currentAuctionItem = item;
         currentWinningUser = leadingUser;
+        finalStandingLines = standingLines;
         
         if (item != null) {
             currentAuctionItemName = item.getItemName();
         }
         else {
             currentAuctionItemName = "";
+        }
+        
+        if (standingLines==null) {
+            this.finalStandingLines = new ArrayList<String>();
         }
     }
 
@@ -249,7 +254,7 @@ public class ConsoleView
                     + " available.");
         }
 
-        output.print("Enter bid (at least $" + highestBid + "): ");
+        output.print("Enter bid (at least $" + highestBid + " or `quit` to exit): ");
     }
 
 

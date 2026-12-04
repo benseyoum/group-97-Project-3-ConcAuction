@@ -3,6 +3,7 @@ package concauction.tests;
 
 import concauction.*;
 import java.util.ArrayList;
+import java.util.List;
 import student.TestCase;
 
 /**
@@ -24,7 +25,7 @@ public class BiddingManagerTest
         private User lastWinner;
         private int updateCount;
 
-        public void update(int highestBid, Item item, User winningUser)
+        public void update(int highestBid, Item item, User winningUser, List<String> standingLines)
         {
             lastBid = highestBid;
             if (item != null)

@@ -32,9 +32,6 @@ public class ConcAuctionMain
 
         model.addObserver(view);
 
-        Item first = model.getAuctionQueue().peek();
-        view.update(model.getHighestBid(), first, null);
-
         // Check user select menu
         boolean userSelectMenuValid = false;
         view.userSelectMenu();
@@ -74,7 +71,6 @@ public class ConcAuctionMain
         // Final standings will be provided by the
         // model/controller once the ranking is ready.
 
-        view.setFinalStandings(model.calculateFinalRanking());
         view.finalWinScreenMenu();
     }
 }
